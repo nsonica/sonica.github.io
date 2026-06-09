@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cyber Sicuri - 10 Passi a Prova di Hacker</title>
+    <style>
+        :root {
+            --bg-gradient: linear-gradient(135deg, #0f172a 0%, #1e1b4b 100%);
+            --card-bg: #1e293b;
+            --text-main: #f8fafc;
+            --text-muted: #94a3b8;
+            --primary-glow: #06b6d4; /* Ciano vivace */
+            --secondary-glow: #8b5cf6; /* Viola elettrico */
+            --accent-orange: #f97316; /* Arancione pop per gli esempi */
+        }
+
+        body {
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            background: var(--bg-gradient);
+            color: var(--text-main);
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            min-height: 100vh;
+        }
+
+        header {
+            text-align: center;
+            padding: 5rem 1rem 3rem 1rem;
+            background: radial-gradient(circle at top, rgba(6, 182, 212, 0.15) 0%, transparent 60%);
+        }
+
+        header h1 {
+            font-size: 3rem;
+            margin: 0;
+            background: linear-gradient(to right, var(--primary-glow), var(--secondary-glow));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            font-weight: 800;
+            letter-spacing: -1px;
+        }
+
+        header p {
+            color: var(--text-muted);
+            font-size: 1.2rem;
+            max-width: 600px;
+            margin: 1rem auto 0 auto;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 0 1.5rem 4rem 1.5rem;
+        }
+
+        .rule-card {
+            background: var(--card-bg);
+            border-radius: 16px;
+            padding: 2rem;
+            margin-bottom: 2.5rem;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+            border: 1px solid rgba(255,255,255,0.05);
+            overflow: hidden;
+        }
+
+        .rule-header {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            margin-bottom: 1rem;
+        }
+
+        .rule-number {
+            background: linear-gradient(135deg, var(--primary-glow), var(--secondary-glow));
+            color: #fff;
+            font-weight: bold;
+            font-size: 1.2rem;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+            box-shadow: 0 0 15px rgba(6, 182, 212, 0.4);
+        }
+
+        .rule-title {
+            font-size: 1.5rem;
+            margin: 0;
+            color: #fff;
+        }
+
+        .rule-description {
+            color: var(--text-main);
+            font-size: 1.05rem;
+            margin-bottom: 1.5rem;
+        }
+
+        /* Box Immagine */
+        .image-container {
+            width: 100%;
+            max-height: 350px;
+            border-radius: 12px;
+            overflow: hidden;
+            margin-bottom: 1.5rem;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .image-container img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .example-box {
+            background: rgba(249, 115, 22, 0.08);
+            border-left: 4px solid var(--accent-orange);
+            padding: 1.2rem;
+            border-radius: 0 12px 12px 0;
+            margin-bottom: 1.5rem;
+        }
+
+        .example-box strong {
+            color: var(--accent-orange);
+            text-transform: uppercase;
+            font-size: 0.85rem;
+            letter-spacing: 1px;
+            display: block;
+            margin-bottom: 0.3rem;
+        }
+
+        .official-link {
+            display: inline-flex;
+            align-items: center;
+            color: var(--primary-glow);
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.95rem;
+            transition: color 0.2s;
+        }
+
+        .official-link:hover {
+            color: #fff;
+            text-decoration: underline;
+        }
+
+        footer {
+            text-align: center;
+            padding: 3rem 1rem;
+            background: #0b0f19;
+            color: var(--text-muted);
+            border-top: 1px solid rgba(255,255,255,0.05);
+        }
+
+        @media (max-width: 600px) {
+            header h1 { font-size: 2.2rem; }
+            .rule-header { flex-direction: column; align-items: flex-start; gap: 10px; }
+            .rule-title { font-size: 1.3rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Cyber Sicuri</h1>
+        <p>Il blog leggero, moderno e senza paroloni tecnici per difendersi dai furbetti della rete.</p>
+    </header>
+
+    <div class="container">
+
+        <!-- Regola 1 -->
+        <div class="rule-card">
+            <div class="rule-header">
+                <div class="rule-number">1</div>
+                <h2 class="rule-title">Impara a riconoscere i pericoli</h2>
+            </div>
+            <p class="rule-description">La sicurezza parte dalla conoscenza. Sapere come si muovono i "ladri digitali" ti aiuta a non cadere nelle loro trappole.</p>
+            
+            <div class="image-container">
+                <!-- IMMAGINE DI ESEMPIO (Sostituisci il link src con la tua immagine quando vuoi) -->
+                <img src="https://encrypted-tbn3.gstatic.com/licensed-image?q=tbn:ANd9GcRYOXiG_oCQ_I2RRnjudMUdYDHghtBn4CT9l3RnIB_OcTrN1vpmTqqIfKjmpLmCc2cfErvdkoMnOvdVuEY" alt="Illustrazione Phishing">
+            </div>
+
+            <div class="example-box">
+                <strong>💡 Occhio al tranello!</strong>
+                Se ricevi un'email che ti dice che hai vinto un premio inaspettato o che il tuo conto è bloccato, fermati. È un segnale di pericolo tipico del "phishing" (truffe via email).
+            </div>
+            <a href="https://www.commissariatodips.it/" target="_blank" class="official-link">Segnala una truffa alla Polizia Postale →</a>
+        </div>
+
+        <!-- Regola 2 -->
+        <div class="rule-card">
+            <div class="rule-header">
+                <div class="rule-number">2</div>
+                <h2 class="rule-title">Non raccontare tutto di te online</h2>
+            </div>
+            <p class="rule-description">La tua identità digitale è preziosa. Fornisci solo i dati strettamente necessari quando ti iscrivi a un sito.</p>
+            
+            <div class="example-box">
+                <strong>💡 Occhio al tranello!</strong>
+                Se un sito per scaricare ricette ti chiede il tuo codice fiscale o l'indirizzo di casa, non darglieli. Non sono necessari per quel servizio.
+            </div>
+            <a href="https://www.garanteprivacy.it/" target="_blank" class="official-link">Scopri i tuoi diritti sul Garante della Privacy →</a>
+        </div>
+
+        <!-- Regola 3 -->
+        <div class="rule-card">
+            <div class="rule-header">
+                <div class="rule-number">3</div>
+                <h2 class="rule-title">Usa la "doppia chiave" (MFA)</h2>
+            </div>
+            <p class="rule-description">Non affidarti solo alla password. Usa sistemi che chiedono una seconda conferma, di solito sul cellulare.</p>
+            
+            <div class="image-container">
+                <img src="https://encrypted-tbn3.gstatic.com/licensed-image?q=tbn:ANd9GcThrajQ9ZC1SGdKLj7lg85He9YzBoj4eND5Mc2mpUg75a5azrNPkDGkmHi5I0B564GRoXKKuhsKT9cAT_c" alt="Autenticazione a due fattori">
+            </div>
+
+            <div class="example-box">
+                <strong>💡 Occhio al tranello!</strong>
+                È come avere una porta blindata con due serrature diverse. Quando accedi alla tua banca o alla tua email, il sito ti manda un codice via SMS o tramite app: usalo sempre.
+            </div>
+            <a href="https://support.google.com/accounts/answer/185839" target="_blank" class="official-link">Guida Google alla verifica in 2 passaggi →</a>
+        </div>
+
+        <!-- Regola 4 -->
+        <div class="rule-card">
+            <div class="rule-header">
+                <div class="rule-number">4</div>
+                <h2 class="rule-title">Pensaci due vezes prima di pubblicare sui Social</h2>
+            </div>
+            <p class="rule-description">Meno informazioni condividi su Facebook, Instagram o WhatsApp, più sei al sicuro. Una volta online, è difficile tornare indietro.</p>
+            
+            <div class="example-box">
+                <strong>💡 Occhio al tranello!</strong>
+                Evita di pubblicare la foto del tuo biglietto aereo (contiene dati sensibili) o di scrivere "Siamo in vacanza per due settimane", informando tutti che la tua casa è vuota.
+            </div>
+        </div>
+
+        <!-- Regola 5 -->
+        <div class="rule-card">
+            <div class="rule-header">
+                <div class="rule-number">5</div>
+                <h2 class="rule-title">Chiudi sempre lo schermo quando ti allontani</h2>
+            </div>
+            <p class="rule-description">Anche se ti allontani per un minuto, blocca il tuo computer o cellulare, specialmente se ci sono altre persone nei paraggi.</p>
+            
+            <div class="example-box">
+                <strong>💡 Occhio al tranello!</strong>
+                Se sei al bar o in ufficio e vai a prendere un caffè, premi il tasto di blocco. Impedirai a chiunque di sbirciare i tuoi messaggi o file.
+            </div>
+        </div>
+
+        <!-- Regola 6 -->
+        <div class="rule-card">
+            <div class="rule-header">
+                <div class="rule-number">6</div>
+                <h2 class="rule-title">Preparati al peggio: la cancellazione a distanza</h2>
+            </div>
+            <p class="rule-description">Attiva le funzioni che permettono di cancellare i dati se perdi il telefono o se te lo rubano.</p>
+            
+            <div class="example-box">
+                <strong>💡 Occhio al tranello!</strong>
+                Usa funzioni come "Trova il mio dispositivo" (Android) o "Dov'è" (iPhone). Se il telefono sparisce, puoi cancellare tutto dal computer per evitare che i tuoi dati finiscano in mani sbagliate.
+            </div>
+            <a href="https://support.apple.com/it-it/find-my" target="_blank" class="official-link">Come usare "Dov'è" su dispositivi Apple →</a>
+        </div>
+
+        <!-- Regola 7 -->
+        <div class="rule-card">
+            <div class="rule-header">
+                <div class="rule-number">7</div>
+                <h2 class="rule-title">Fai fare i "controlli medici" ai tuoi dispositivi</h2>
+            </div>
+            <p class="rule-description">Gli aggiornamenti riparano i punti deboli che i criminali usano per entrare nei tuoi sistemi. Attiva quelli automatici.</p>
+            
+            <div class="example-box">
+                <strong>💡 Occhio al tranello!</strong>
+                Quando il tuo smartphone ti dice "Nuovo aggiornamento di sistema disponibile", non ignorarlo. È come mettere un rinforzo alle finestre di casa.
+            </div>
+        </div>
+
+        <!-- Regola 8 -->
+        <div class="rule-card">
+            <div class="rule-header">
+                <div class="rule-number">8</div>
+                <h2 class="rule-title">Fai sempre una copia dei tuoi file (Backup)</h2>
+            </div>
+            <p class="rule-description">Salva regolarmente le tue foto e i tuoi documenti importanti su un disco esterno o su una memoria online (cloud).</p>
+            
+            <div class="example-box">
+                <strong>💡 Occhio al tranello!</strong>
+                Se il tuo computer si rompe improvvisamente, avere una copia delle foto di famiglia su una chiavetta USB o su Google Drive/iCloud ti eviterà di perderle per sempre.
+            </div>
+        </div>
+
+        <!-- Regola 9 -->
+        <div class="rule-card">
+            <div class="rule-header">
+                <div class="rule-number">9</div>
+                <h2 class="rule-title">Usa un "tunnel sicuro" (VPN) se lavori fuori</h2>
+            </div>
+            <p class="rule-description">Se usi il Wi-Fi pubblico (come quello di una stazione o un hotel), proteggi la tua connessione con una VPN.</p>
+            
+            <div class="image-container">
+                <img src="https://encrypted-tbn3.gstatic.com/licensed-image?q=tbn:ANd9GcTo0OvNzmy10yeBPepOO7jceuZhxw5kQ0q2167o-ucCkFoxla0tCGn2kK3wy_OsC_aXOZIopuFpLnm0q2Q" alt="Schema funzionamento VPN">
+            </div>
+
+            <div class="example-box">
+                <strong>💡 Occhio al tranello!</strong>
+                Una VPN agisce come un tunnel segreto che nasconde quello che fai agli estranei che usano la stessa rete Wi-Fi gratuita.
+            </div>
+        </div>
+
+        <!-- Regola 10 -->
+        <div class="rule-card">
+            <div class="rule-header">
+                <div class="rule-number">10</div>
+                <h2 class="rule-title">Non fidarti ciecamente, verifica sempre</h2>
+            </div>
+            <p class="rule-description">Anche se un messaggio sembra arrivare da un amico o da un'azienda nota, potrebbe essere un inganno.</p>
+            
+            <div class="example-box">
+                <strong>💡 Occhio al tranello!</strong>
+                Ricevi un messaggio su WhatsApp da un "amico" che ti chiede soldi perché è in emergenza? Non rispondere subito. Chiamalo direttamente al telefono per verificare se è davvero lui.
+            </div>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Cyber Sicuri Blog. Creato per rendere il web un posto più sicuro.</p>
+    </footer>
+
+</body>
+</html>
